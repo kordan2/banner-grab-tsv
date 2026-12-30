@@ -1,0 +1,1 @@
+Tiny Rust CLI configured via env vars that grabs TCP banners from hosts listed in YAML configs, stages an atomic temp write, and prints TSV.
