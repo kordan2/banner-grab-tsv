@@ -8,3 +8,5 @@ fn main() {
     let _ = fs::write(&tmp, &line).and_then(|_| fs::rename(&tmp, "/tmp/banner.tsv"));
     print!("{}", line);
 }
+#[allow(dead_code)]
+fn trim_newlines(s: &str) -> &str { s.trim_end_matches(['\r', '\n']) }
